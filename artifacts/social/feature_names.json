@@ -1,0 +1,25 @@
+{
+  "feature_names": [
+    "Injury_rate",
+    "Women_Employees",
+    "Human_Rights",
+    "Strikes",
+    "Turnover_empl",
+    "Industry",
+    "Market_cap",
+    "Total_assets",
+    "Net_income",
+    "RETURN_ON_ASSET",
+    "QUICK_RATIO",
+    "ASSET_GROWTH",
+    "BVPS",
+    "Shares",
+    "date_year",
+    "date_month",
+    "date_quarter",
+    "date_is_year_end",
+    "profitability_ratio",
+    "log_total_assets",
+    "log_market_cap"
+  ]
+}

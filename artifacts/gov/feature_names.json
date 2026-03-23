@@ -1,0 +1,25 @@
+{
+  "feature_names": [
+    "Board_Size",
+    "Shareholder_Rights",
+    "Board_gen_div",
+    "Bribery",
+    "FNCL_LVRG",
+    "PE_RATIO",
+    "Net_income",
+    "RETURN_ON_ASSET",
+    "QUICK_RATIO",
+    "Market_cap",
+    "Total_assets",
+    "Industry",
+    "BVPS",
+    "Shares",
+    "date_year",
+    "date_month",
+    "date_quarter",
+    "date_is_year_end",
+    "profitability_ratio",
+    "log_total_assets",
+    "log_market_cap"
+  ]
+}

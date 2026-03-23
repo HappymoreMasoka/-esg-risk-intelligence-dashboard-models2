@@ -1,0 +1,31 @@
+{
+  "feature_names": [
+    "Scope_1",
+    "Scope_2",
+    "CO2_emissions",
+    "Energy_use",
+    "Water_use",
+    "Water_recycle",
+    "Toxic_chem_red",
+    "Recycling_Initiatives",
+    "Industry",
+    "Market_cap",
+    "Total_assets",
+    "Net_income",
+    "RETURN_ON_ASSET",
+    "BVPS",
+    "Shares",
+    "date_year",
+    "date_month",
+    "date_quarter",
+    "date_is_year_end",
+    "emissions_intensity",
+    "energy_intensity",
+    "water_intensity",
+    "water_recycle_ratio",
+    "total_scope_emissions",
+    "profitability_ratio",
+    "log_total_assets",
+    "log_market_cap"
+  ]
+}

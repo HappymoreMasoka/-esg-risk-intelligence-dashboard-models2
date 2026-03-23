@@ -1,0 +1,15 @@
+2026-03-23 15:21:16,934 | INFO | esg_ml.pipelines.base_pipeline | Starting pipeline for model: env
+2026-03-23 15:21:16,935 | INFO | esg_ml.data.loader | Loading dataset from C:\Users\masoka\Downloads\esg-risk-intelligence-dashboard\data\raw\esg.csv
+2026-03-23 15:23:24,953 | INFO | esg_ml.pipelines.base_pipeline | Starting pipeline for model: env
+2026-03-23 15:23:24,954 | INFO | esg_ml.data.loader | Loading dataset from C:\Users\masoka\Downloads\esg-risk-intelligence-dashboard\data\raw\esg.csv
+2026-03-23 15:23:24,970 | INFO | esg_ml.data.loader | Dataset loaded with shape (720, 35)
+2026-03-23 15:23:25,277 | INFO | esg_ml.pipelines.base_pipeline | Finished env pipeline with metrics: {'rmse': 11.293367513129583, 'mae': 8.112173918573319, 'r2': 0.781931713070556}
+2026-03-23 15:23:25,278 | INFO | esg_ml.pipelines.base_pipeline | Starting pipeline for model: social
+2026-03-23 15:23:25,278 | INFO | esg_ml.data.loader | Loading dataset from C:\Users\masoka\Downloads\esg-risk-intelligence-dashboard\data\raw\esg.csv
+2026-03-23 15:23:25,283 | INFO | esg_ml.data.loader | Dataset loaded with shape (720, 35)
+2026-03-23 15:23:25,551 | INFO | esg_ml.pipelines.base_pipeline | Finished social pipeline with metrics: {'rmse': 9.707693049732791, 'mae': 7.7554784758625095, 'r2': 0.7186970560189292}
+2026-03-23 15:23:25,552 | INFO | esg_ml.pipelines.base_pipeline | Starting pipeline for model: gov
+2026-03-23 15:23:25,552 | INFO | esg_ml.data.loader | Loading dataset from C:\Users\masoka\Downloads\esg-risk-intelligence-dashboard\data\raw\esg.csv
+2026-03-23 15:23:25,559 | INFO | esg_ml.data.loader | Dataset loaded with shape (720, 35)
+2026-03-23 15:23:25,806 | INFO | esg_ml.pipelines.base_pipeline | Finished gov pipeline with metrics: {'rmse': 14.295359189478729, 'mae': 11.100623831919616, 'r2': 0.5028819910842035}
+2026-03-23 15:23:25,806 | INFO | __main__ | All training completed: {'env': {'rmse': 11.293367513129583, 'mae': 8.112173918573319, 'r2': 0.781931713070556}, 'social': {'rmse': 9.707693049732791, 'mae': 7.7554784758625095, 'r2': 0.7186970560189292}, 'gov': {'rmse': 14.295359189478729, 'mae': 11.100623831919616, 'r2': 0.5028819910842035}}
